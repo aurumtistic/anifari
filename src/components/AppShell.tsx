@@ -105,13 +105,14 @@ const NAV_ITEMS: NavItem[] = [
 
 function BrandMark() {
   return (
-    <span
-      className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-xs font-bold tracking-tight"
-      style={{ backgroundColor: "var(--accent)", color: "var(--accent-fg)" }}
+    <img
+      src="/icon.svg"
+      alt=""
+      width={28}
+      height={28}
+      className="h-7 w-7 shrink-0 rounded-md"
       aria-hidden="true"
-    >
-      A
-    </span>
+    />
   );
 }
 
