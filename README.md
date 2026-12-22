@@ -1,8 +1,20 @@
-# Anifari
+<p align="center">
+  <img src="public/icon.svg" width="84" height="84" alt="Anifari" />
+</p>
 
-Неофициальный селф-хост веб-клиент и PWA для Anixart под iPhone Safari и браузера.
+<h1 align="center">Anifari</h1>
+
+<p align="center">
+  Неофициальный селф-хост веб-клиент и PWA для Anixart под iPhone Safari и обычные браузеры.
+</p>
 
 Проект некоммерческий, не связан с Anixart, не хранит и не раздаёт видеофайлы. Токен аккаунта хранится только на твоём сервере в `HttpOnly` cookie.
+
+## Скриншоты
+
+| мяу | мяу | мяу | мяуууу |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="210" alt="Главная" /> | <img src="docs/screenshots/explore.png" width="210" alt="Обзор" /> | <img src="docs/screenshots/bookmarks.png" width="210" alt="Закладки" /> | <img src="docs/screenshots/options.png" width="210" alt="Опции" /> |
 
 ## Чендге Лог (v1.2.2)
 
@@ -21,6 +33,14 @@
 
 Поддерживаемые источники видео: Kodik, AniLibria, Sibnet, StudioMir, RuTube, SovetRomantica, Allvideo (с откатом на iframe, если прямой поток недоступен).
 
+## Запуск через Docker
+
+```bash
+docker compose up -d --build
+```
+
+Если сервер доступен только по HTTPS, задай `COOKIE_SECURE=true` в `docker-compose.yml` или `.env`.
+
 ## Локальный запуск
 
 ```bash
@@ -31,23 +51,18 @@ npm run start
 
 Приложение откроется на `http://localhost:3000`. Для разработки: `npm run dev`.
 
-## Запуск через Docker
-
-```bash
-docker compose up -d --build
-```
-
-Если сервер доступен только по HTTPS, задай `COOKIE_SECURE=true` в `docker-compose.yml` или `.env`.
-
-## Установка на iPhone Safari
+## Установка на Safari
 
 Чтобы Safari поставил PWA и сохранял сессию, открой сервер по HTTPS (через Caddy, Cloudflare Tunnel или Tailscale Serve):
 
 1. Открой адрес сервера в Safari.
 2. Нажми «Поделиться» в нижней панели.
-3. Выбери «На экран „Домой“» и подтверди.
+3. Выбери «На экран „Домой“» и подтверди
 
-## План развития
+<img src="docs/screenshots/safari example namber uno.jpg" width="210" alt="Экзампле" />
+
+
+## План деградации
 
 Запланированные функции (Shikimori, уведомления о сериях, свои коллекции) записаны в [ROADMAP.md](ROADMAP.md).
 
