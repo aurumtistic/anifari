@@ -1,7 +1,7 @@
 {
   "name": "Anifari",
   "short_name": "Anifari",
-  "description": "Веб-клиент Anixart для iPhone Safari",
+  "description": "Веб клиентик Anixart для iPhone Safari и десктоп",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0D0E11",
