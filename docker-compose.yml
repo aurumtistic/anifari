@@ -1,0 +1,11 @@
+services:
+  anifari:
+    build: .
+    container_name: anifari
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - ANIXART_API_BASE_URL=https://api-s.anixsekai.com
+      - COOKIE_SECURE=false
+      - PORT=3000
